@@ -1,3 +1,5 @@
+// Brian Ribeiro
+
 import './App.css';
 import { useState } from 'react';
 
@@ -9,21 +11,21 @@ const App = () => {
 
   const buyDoubleStuffed = () => {
     if (count >= 10) {
-      setMultiplyer(multiplyer * 2);
+      setMultiplyer(multiplyer + 1); // If Instead setMultiplyer(multiplyer * 2) multiplyer increases exponentially.
       setCount(count - 10);
     }
   }
 
   const buyPartyPack = () => {
     if (count>= 100) {
-      setMultiplyer(multiplyer * 5);
+      setMultiplyer(multiplyer + 5); // Same issue as above
       setCount(count - 100);
     }
   }
 
   const buyFullFeast = () => {
     if (count >= 1000) {
-      setMultiplyer(multiplyer * 10);
+      setMultiplyer(multiplyer + 10); // Same issue as above
       setCount(count - 1000);
       }
   }
@@ -33,6 +35,7 @@ const App = () => {
     <div className="App">
       <div className = "header">
         <h1>Samosa Selecter</h1>
+        <h2> by Brian Ribeiro</h2>
         <h2>Count: {count}</h2>
         <img className = "samosa" src = "src/kindpng_5575103.png" onClick = {updateCount}/>
       </div>
