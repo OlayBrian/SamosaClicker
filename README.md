@@ -2,6 +2,8 @@
 
 Brian Ribeiro
 
+<video controls src="Screen Recording 2026-02-04 at 4.20.51 PM.mov" title="Title"></video>
+
 Required Features:
 
 - [X] A large samosa that the user can click to harvest one samosa at a time
