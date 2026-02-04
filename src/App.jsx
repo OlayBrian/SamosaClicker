@@ -10,18 +10,21 @@ const App = () => {
   const buyDoubleStuffed = () => {
     if (count >= 10) {
       setMultiplyer(multiplyer * 2);
+      setCount(count - 10);
     }
   }
 
   const buyPartyPack = () => {
     if (count>= 100) {
       setMultiplyer(multiplyer * 5);
+      setCount(count - 100);
     }
   }
 
   const buyFullFeast = () => {
     if (count >= 1000) {
       setMultiplyer(multiplyer * 10);
+      setCount(count - 1000);
       }
   }
 
